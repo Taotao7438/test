@@ -1,0 +1,73 @@
+[gd_scene load_steps=5 format=3 uid="uid://ru7fy763qdyk"]
+
+[ext_resource type="FontFile" uid="uid://dpgh7ojydre0q" path="res://fonts/Crackman.otf" id="1_nu66r"]
+[ext_resource type="Script" uid="uid://qjq8o0awt57r" path="res://Scene/tiitle.gd" id="1_tlf6x"]
+[ext_resource type="Texture2D" uid="uid://cy81hke84a7sb" path="res://graphics/player/player_simple.png" id="2_tlf6x"]
+[ext_resource type="FontFile" uid="uid://b8nmsxe7nwabw" path="res://fonts/Better VCR 9.0.1.ttf" id="3_hwqd2"]
+
+[node name="tiitle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tlf6x")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.25185454, 0.00052876445, 0.63834995, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.279
+anchor_right = 0.5
+anchor_bottom = 0.279
+offset_left = -352.5
+offset_top = -84.5
+offset_right = 352.5
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_nu66r")
+theme_override_font_sizes/font_size = 140
+text = "Car Game"
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 50.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_tlf6x")
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.651
+anchor_right = 0.5
+anchor_bottom = 0.651
+offset_left = -64.5
+offset_top = -11.5
+offset_right = 64.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_hwqd2")
+theme_override_font_sizes/font_size = 25
+text = "High  score：123"

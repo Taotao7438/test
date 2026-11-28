@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://3b12l7ahd8gf"]
+
+[ext_resource type="Script" uid="uid://cbhpfavuo7jrn" path="res://Scene/globle.gd" id="1_xmi0l"]
+[ext_resource type="AudioStream" uid="uid://dt1s8yl424qr0" path="res://audio/S31-City on Speed.ogg" id="2_cn1ad"]
+
+[node name="Globle" type="Node"]
+script = ExtResource("1_xmi0l")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_cn1ad")
+volume_db = -15.0
+autoplay = true
+parameters/looping = true
